@@ -1,0 +1,22 @@
+# 编辑器
+.vscode/
+.idea/
+*.swp
+*~
+
+# 系统
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# eNSP / 模拟器缓存
+*.bak
+*.tmp
+DeviceConfig/
+
+# Python（后续自动化脚本用）
+__pycache__/
+*.pyc
+.venv/
+
+# 注意：.topo 和 .cfg 是核心资产，必须提交，不要忽略
