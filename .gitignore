@@ -20,3 +20,6 @@ __pycache__/
 .venv/
 
 # 注意：.topo 和 .cfg 是核心资产，必须提交，不要忽略
+
+# Obsidian（本地配置，不共享）
+.obsidian/
